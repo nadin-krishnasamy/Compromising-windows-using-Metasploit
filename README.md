@@ -1,5 +1,4 @@
-<img width="1197" height="255" alt="Screenshot 2026-12-04 234126" src="https://github.com/user-attachments/assets/ec8ef06f-c9b6-4a95-8cec-905e5d9c51f6" /><img width="826" height="592" alt="Screenshot 2026-12-04 231924" src="https://github.com/user-attachments/assets/e4f1d99d-fc32-49f4-8663-c9c9ad757dc7" /># Metasploit
-Compromising windows using Metasploit
+# Compromising windows using Metasploit
 
 # AIM:
 
